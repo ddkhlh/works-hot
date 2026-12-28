@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>黄良华 · AI漫剧创作，AI漫剧运营，自媒体运营</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#08080c;color:#f5f1e8;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif}header{padding:56px 24px 8px;text-align:center}h1{font-size:44px;margin:0;letter-spacing:4px}.sub{color:#c9b8ff;font-size:18px;margin-top:12px}main{max-width:1180px;margin:auto;padding:24px}h2{font-size:28px;margin:44px 0 6px}.desc{color:#aaa;margin-bottom:20px}.stats{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 22px}.stat{border:1px solid #333;border-radius:14px;padding:14px 22px;background:#12121a}.stat b{font-size:26px;color:#ffd166;display:block}.stat span{color:#aaa;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}.card{background:#12121a;border:1px solid #262633;border-radius:20px;overflow:hidden}.card video{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;display:block}.info{padding:16px}.info h3{margin:0 0 6px;font-size:18px}.info p{color:#aaa;margin:0}.badge{color:#ffd166;font-weight:700}.profile{width:100%;border-radius:20px;border:1px solid #333;display:block}.profilewrap{grid-column:1/-1}.profilewrap .profile{max-height:640px;object-fit:contain;background:#12121a}footer{text-align:center;color:#999;padding:56px 20px;line-height:2}a{color:#c9b8ff}@media(max-width:600px){h1{font-size:36px}}</style></head>
+<body><header><h1>黄良华</h1><div class="sub">AI漫剧创作，AI漫剧运营，自媒体运营</div></header>
+<main>
+<h2>20万粉丝账号作品</h2><div class="desc">独立运营账号「哈基咪头头」，以下为精选片段。</div>
+<div class="stats"><div class="stat"><b>20万</b><span>全网粉丝</span></div><div class="stat"><b>903.4万</b><span>单条最高播放</span></div><div class="stat"><b>9.4万</b><span>抖音粉丝</span></div><div class="stat"><b>552万</b><span>抖音获赞</span></div></div>
+<div class="grid">
+<div class="card"><video controls preload="none" playsinline poster="https://cdn.jsdelivr.net/gh/ddkhlh/works-hot@main/hot1.jpg" data-hls="https://cdn.jsdelivr.net/gh/ddkhlh/works-hot@main/hls/hot1.m3u8"></video><div class="info"><h3>“真正的爱，是给予之爱，而非索取之爱”</h3><p><span class="badge">903.4万播放</span> · 精选片段</p></div></div>
+<div class="card"><video controls preload="none" playsinline poster="https://cdn.jsdelivr.net/gh/ddkhlh/works-hot@main/hot2.jpg" data-hls="https://cdn.jsdelivr.net/gh/ddkhlh/works-hot@main/hls/hot2.m3u8"></video><div class="info"><h3>他们不光荣？</h3><p><span class="badge">584.7万播放</span> · 精选片段</p></div></div>
+<div class="profilewrap"><img class="profile" loading="lazy" src="https://cdn.jsdelivr.net/gh/ddkhlh/works-hot@main/profile.png" alt="哈基咪头头抖音主页"><div class="info"><h3>抖音主页 · 哈基咪头头</h3><p>粉丝9.4万 · 获赞552.0万 · 作品385</p></div></div>
+</div>
+<h2>AIGC账号作品</h2><div class="desc">AI动画短片，完整版。网页预览版，完整原画质可提供。</div>
+<div class="grid">
+<div class="card"><video controls preload="none" playsinline poster="https://cdn.jsdelivr.net/gh/ddkhlh/works-aigc1@main/aigc1.jpg" data-hls="https://cdn.jsdelivr.net/gh/ddkhlh/works-aigc1@main/hls/aigc1.m3u8"></video><div class="info"><h3>《我能消除所有痛觉》</h3><p>完整版</p></div></div>
+<div class="card"><video controls preload="none" playsinline poster="https://cdn.jsdelivr.net/gh/ddkhlh/works-aigc2@main/aigc2.jpg" data-hls="https://cdn.jsdelivr.net/gh/ddkhlh/works-aigc2@main/hls/aigc2.m3u8"></video><div class="info"><h3>《每天重新认识你》</h3><p>完整版</p></div></div>
+<div class="card"><video controls preload="none" playsinline poster="https://cdn.jsdelivr.net/gh/ddkhlh/works-aigc3@main/aigc3.jpg" data-hls="https://cdn.jsdelivr.net/gh/ddkhlh/works-aigc3@main/hls/aigc3.m3u8"></video><div class="info"><h3>《最后一次》</h3><p>完整版</p></div></div>
+</div>
+</main><footer>黄良华<br>电话/微信：136-8744-3019 · 邮箱：<a href="mailto:hlianghua2024@163.com">hlianghua2024@163.com</a></footer>
+<script>
+document.querySelectorAll('video').forEach(function(v){
+ v.addEventListener('play',function(){document.querySelectorAll('video').forEach(function(o){if(o!==v&&!o.paused)o.pause();});});
+ function load(){ if(v.dataset.loaded)return; v.dataset.loaded=1; var src=v.dataset.hls;
+  if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=src;v.play();}
+  else{var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';s.onload=function(){if(window.Hls&&Hls.isSupported()){var h=new Hls({maxBufferLength:30});h.loadSource(src);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,function(){v.play();});}else v.src=src;};document.head.appendChild(s);} }
+ v.addEventListener('click',load); v.addEventListener('touchstart',load,{once:true});
+});
+</script></body></html>
